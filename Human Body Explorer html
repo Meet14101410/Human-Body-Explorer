@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Human Body Explorer</title>
+</head>
+<body style="text-align:center;font-family:Arial;background:#e8f6ff;">
+
+  <h1>🧍 Human Body Explorer</h1>
+  <p>Click below to explore body organs!</p>
+
+  <button onclick="showOrgans()">Explore</button>
+
+  <p id="demo"></p>
+
+  <script>
+    function showOrgans() {
+      document.getElementById("demo").innerHTML =
+        "🫀 Heart | 🫁 Lungs | 🧠 Brain | 🦴 Bones";
+    }
+  </script>
+
+</body>
+</html>
